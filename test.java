@@ -5,6 +5,7 @@ import java.io.IOException;
  * extended by Graydon Bush
  */
 // HIIIIIII
+// what's 5 + 3?
 public interface Connectable {
 	public void connect() throws IOException;
 	public void send(String message);	
